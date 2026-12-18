@@ -9,7 +9,7 @@
 Two fast, remote-friendly IPTV players built from scratch for Android TV.
 Arabic and English interface.
 
-[![Download](https://img.shields.io/badge/Download-APK-e50914?style=for-the-badge&logo=android&logoColor=white)](https://github.com/ahmedmoky/livewave-iptv/releases/latest)
+[![Download](https://img.shields.io/badge/Download-APK-e50914?style=for-the-badge&logo=android&logoColor=white)](https://github.com/ahmedmoky/android-tv-iptv-players/releases/latest)
 &nbsp;
 [![Website](https://img.shields.io/badge/Website-livewave--iptv.web.app-1f6feb?style=for-the-badge)](https://livewave-iptv.web.app/)
 
@@ -107,7 +107,7 @@ A very light live-TV player (about 1 MB) made for quick zapping with the remote.
 
 ## Install on the TV
 
-1. Download the APK from [Releases](https://github.com/ahmedmoky/livewave-iptv/releases/latest)
+1. Download [MokyIPTV-Player.apk](https://github.com/ahmedmoky/android-tv-iptv-players/releases/latest/download/MokyIPTV-Player.apk) or [LiveWave.apk](https://github.com/ahmedmoky/android-tv-iptv-players/releases/latest/download/LiveWave.apk) from [Releases](https://github.com/ahmedmoky/android-tv-iptv-players/releases/latest)
    or the [website](https://livewave-iptv.web.app/). The *Downloader* app on the TV works well.
 2. Allow installing from unknown sources for that app, then open the APK.
 3. Open **Moky** and sign in with your Xtream Codes server, user name and password,
